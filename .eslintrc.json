@@ -1,0 +1,9 @@
+{
+  "ignorePatterns": [
+    "node_modules",
+    "dist",
+    "build",
+    ".expo"
+  ],
+  "extends": "expo/eslintrc-base"
+}
